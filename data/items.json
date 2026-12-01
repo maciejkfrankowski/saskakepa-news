@@ -1,5 +1,17 @@
 [
  {
+  "id": "02a1d34a94f42778",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Iluminacja choinki, koncert i wspólne kolędowanie w Zaułku Żabczyńskich",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/iluminacja-choinki-koncert-i-wspolne-koledowanie-w-zaulku-zabczynskich-3/",
+  "published": "2026-12-01",
+  "fetched_at": "2026-12-01T22:43:18+00:00",
+  "event_date": "2026-12-05 17:00:00"
+ },
+ {
   "id": "90bf5eb92ebfa27e",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
@@ -86,7 +98,7 @@
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
   "category": "kultura",
-  "title": "Cały ten JAZZ! MEET! – Kamila Drabek",
+  "title": "Cały ten JAZZ! MEET! – Kamila Drabek – ODWOŁANE – Zapraszamy na film o jazzie",
   "lead": "",
   "url": "https://promkultury.pl/wydarzenie/caly-ten-jazz-meet-kamila-drabek/",
   "published": "2026-11-27",
