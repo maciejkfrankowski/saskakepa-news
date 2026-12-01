@@ -1,5 +1,39 @@
 [
  {
+  "id": "90bf5eb92ebfa27e",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Roraty",
+  "lead": "od 30 listopada 2026 r.",
+  "url": "https://atenska12.pl/2026/11/30/roraty/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-12-01T00:02:20+00:00",
+  "event_date": "",
+  "image": "https://atenska12.pl/wp-content/uploads/2026/11/Roraty-724x1024.webp"
+ },
+ {
+  "id": "be6f024975c74f7f",
+  "source": "prom",
+  "source_name": "PROM Kultury Saska Kępa",
+  "category": "kultura",
+  "title": "KINO KĘPA w grudniu",
+  "lead": "Grudzień przynosi do Kina Kępa różnorodne filmowe historie: od przewrotnej gry z rzeczywistością, przez komediowe perypetie i świąteczne opowieści, po […]",
+  "url": "https://promkultury.pl/kino-kepa-w-grudniu/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-12-01T00:02:09+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "cinema",
+   "picks": [
+    "cinema-1",
+    "cinema-2",
+    "cinema-5"
+   ]
+  }
+ },
+ {
   "id": "a3a1961babd555d3",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
