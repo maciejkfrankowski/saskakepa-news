@@ -1,5 +1,30 @@
 [
  {
+  "id": "ef241452ee2f990b",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Dźwiękoludki: “Hity mikołajkowej ekipy”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/dzwiekoludki-hity-mikolajkowej-ekipy/",
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T13:18:18+00:00",
+  "event_date": "2026-12-06 12:00:00"
+ },
+ {
+  "id": "24242cc8f05f85ed",
+  "source": "narodowy",
+  "source_name": "PGE Narodowy",
+  "category": "okolica",
+  "title": "Bruno Mars po raz pierwszy na ORLEN Narodowym!",
+  "lead": "Bruno Mars ogłasza drugą europejską i brytyjską część trasy „THE ROMANTIC TOUR” - nowe koncerty stadionowe latem 2027 roku. Na wszystkich koncertach wystąpią Janelle Monáe oraz Anderson.Paak jako DJ Pee.Wee.",
+  "url": "https://www.orlennarodowy.com.pl/aktualnosci/15471,bruno-mars-po-raz-pierwszy-na-orlen-narodowym",
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T13:18:18+00:00",
+  "event_date": "",
+  "image": "https://www.orlennarodowy.com.pl//upload/editor/image/b_795347295.jpg"
+ },
+ {
   "id": "88c26b7c33ce44d3",
   "source": "narodowy",
   "source_name": "PGE Narodowy",
