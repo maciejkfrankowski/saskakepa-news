@@ -1,5 +1,29 @@
 [
  {
+  "id": "28318f16cc10559a",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Katarzyna Żak „OSOBIŚCIE” — piosenki prosto z serca",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/katarzyna-zak-osobiscie-piosenki-prosto-z-serca/",
+  "published": "2026-12-05",
+  "fetched_at": "2026-12-05T13:25:16+00:00",
+  "event_date": "2026-12-07 19:00:00"
+ },
+ {
+  "id": "90d375d2dc42945a",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "„Przyjaźń” spotkanie z dr psychologii Ewą Woydyłło – Osiatyńską",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/przyjazn-spotkanie-z-dr-psychologii-ewa-woydyllo-osiatynska/",
+  "published": "2026-12-05",
+  "fetched_at": "2026-12-05T13:25:16+00:00",
+  "event_date": "2026-12-08 19:00:00"
+ },
+ {
   "id": "5fbb33990dc7acb2",
   "source": "narodowy",
   "source_name": "PGE Narodowy",
@@ -30,7 +54,7 @@
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
   "category": "kultura",
-  "title": "„Nad wszystko uśmiech twój” Kacper Kuszewski",
+  "title": "„Nad wszystko uśmiech twój” Kacper Kuszewski ODWOŁANE",
   "lead": "",
   "url": "https://promkultury.pl/wydarzenie/nad-wszystko-usmiech-twoj-kacper-kuszewski/",
   "published": "2026-12-04",
