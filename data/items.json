@@ -1,5 +1,110 @@
 [
  {
+  "id": "78adbd13ecf459b9",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Modlitwa do św. Szarbela",
+  "lead": "22 grudnia 2026 r.",
+  "url": "https://atenska12.pl/modlitwa-do-sw-szarbela-2/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ],
+   "missing": "church interior"
+  }
+ },
+ {
+  "id": "d703ddfafa77384c",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Spotkania formacyjne",
+  "lead": "13 grudnia 2026 r.",
+  "url": "https://atenska12.pl/spotkania-formacyjne/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1"
+   ],
+   "missing": "parish meeting room"
+  }
+ },
+ {
+  "id": "dacdac3d65cb9d20",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Rekolekcje adwentowe",
+  "lead": "12 - 15 grudnia 2026 r.",
+  "url": "https://atenska12.pl/rekolekcje-adwentowe/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ]
+  }
+ },
+ {
+  "id": "320e6ff1db666ca7",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "2 Niedziela Adwentu",
+  "lead": "6 grudnia 2026 r.",
+  "url": "https://atenska12.pl/2-niedziela-adwentu/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ]
+  }
+ },
+ {
+  "id": "93ce1a63d40fd016",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "„Czas miłości w opowieściach Adrianny Godlewskiej – Młynarskiej”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/czas-milosci-w-opowiesciach-adrianny-godlewskiej-mlynarskiej/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:50+00:00",
+  "event_date": "2026-12-09 19:00:00"
+ },
+ {
+  "id": "488278029cd27190",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Wernisaż wystawy fotografii podróżniczej Michała Elwertowskiego „Ludzie, przyroda, sytuacje”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/wernisaz-wystawy-fotografii-podrozniczej-michala-elwartowskiego-ludzie-przyroda-sytuacje/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:35:50+00:00",
+  "event_date": "2026-12-10 19:00:00"
+ },
+ {
   "id": "28318f16cc10559a",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
@@ -232,6 +337,26 @@
   "event_date": "2026-12-05 10:30:00"
  },
  {
+  "id": "6004664c59c88928",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "1 Niedziela Adwentu",
+  "lead": "29 listopada 2026 r.",
+  "url": "https://atenska12.pl/1-niedziela-adwentu/",
+  "published": "2026-11-29",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ]
+  }
+ },
+ {
   "id": "25260123bc842f38",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
@@ -432,6 +557,26 @@
   "event_date": "2026-11-28 10:30:00"
  },
  {
+  "id": "d7970ca46bed1723",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Uroczystość Jezusa Chrystusa Króla Wszechświata",
+  "lead": "22 listopada 2026 r.",
+  "url": "https://atenska12.pl/uroczystosc-jezusa-chrystusa-krola-wszechswiata/",
+  "published": "2026-11-22",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-3",
+    "celebration-2"
+   ]
+  }
+ },
+ {
   "id": "f2d41469b32d3cf8",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
@@ -528,6 +673,26 @@
   "fetched_at": "2026-11-22T18:41:11+00:00",
   "event_date": "",
   "image": "https://praga-poludnie.policja.gov.pl/dokumenty/zalaczniki/184/oryginal/184-311704.jpg"
+ },
+ {
+  "id": "c7ed666f3047fed0",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "33 Niedziela Zwykła",
+  "lead": "15 listopada 2026 r.",
+  "url": "https://atenska12.pl/33-niedziela-zwykla/",
+  "published": "2026-11-14",
+  "fetched_at": "2026-12-06T13:35:59+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ]
+  }
  },
  {
   "id": "4c466bc38cd4622d",
