@@ -1,5 +1,29 @@
 [
  {
+  "id": "35887d80d5424c76",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "„Feeling Good, czyli radość w standardzie” Katarzyna Dąbrowska",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/feeling-good-czyli-radosc-w-standardzie-katarzyna-dabrowska/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:30:02+00:00",
+  "event_date": "2026-12-11 19:00:00"
+ },
+ {
+  "id": "740ad061ac34ae5e",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Jazz dla dzieci | Na początku był blues: harmonijka",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/jazz-dla-dzieci-na-poczatku-byl-blues-harmonijka/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:30:02+00:00",
+  "event_date": "2026-12-12 10:30:00"
+ },
+ {
   "id": "78adbd13ecf459b9",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
