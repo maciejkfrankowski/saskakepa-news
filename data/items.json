@@ -1,5 +1,17 @@
 [
  {
+  "id": "788260af53b3945e",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "TEATR KĘPA: „Twoja wina”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/teatr-kepa-twoja-wina-2/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:34:11+00:00",
+  "event_date": "2026-12-12 19:00:00"
+ },
+ {
   "id": "90298e6b7cbdf1d1",
   "source": "narodowy",
   "source_name": "PGE Narodowy",
