@@ -1,5 +1,17 @@
 [
  {
+  "id": "2a172fb7d436d4f9",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "„BAWIMY SIĘ”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/bawimy-sie/",
+  "published": "2026-12-10",
+  "fetched_at": "2026-12-10T19:46:53+00:00",
+  "event_date": "2026-12-13 18:00:00"
+ },
+ {
   "id": "e9e060f3a3f1dcfb",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
