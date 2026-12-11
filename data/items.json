@@ -1,5 +1,30 @@
 [
  {
+  "id": "704ec12418b9f8ed",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Apetyt na słowo… od niej i od niego a nawet wespół",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/apetyt-na-slowo-od-niej-i-od-niego-a-nawet-wespol/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-11T20:58:37+00:00",
+  "event_date": "2026-12-14 19:00:00"
+ },
+ {
+  "id": "874690ee503e7864",
+  "source": "narodowy",
+  "source_name": "PGE Narodowy",
+  "category": "okolica",
+  "title": "Muzyczne lato z sanah – artystka ponownie wystąpi na błoniach areny!",
+  "lead": "Najpopularniejsza artystka polskiej sceny muzycznej wraca na plenerowe sceny. Od czerwca do sierpnia 2027 roku sanah zagra w 8 miastach w kraju. Największe hity i uwielbiane przez fanów przeboje zabrzmią m.in. w…",
+  "url": "https://www.orlennarodowy.com.pl/aktualnosci/15491,muzyczne-lato-z-sanah-----artystka-ponownie-wystapi-na-bloniach-areny",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-11T20:58:37+00:00",
+  "event_date": "",
+  "image": "https://www.orlennarodowy.com.pl//upload/editor/image/b_1056998278.png"
+ },
+ {
   "id": "2a172fb7d436d4f9",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
