@@ -1,5 +1,29 @@
 [
  {
+  "id": "71dc3e138d742601",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Cały ten JAZZ! LIVE! Gary Guthman & Mateusz Kaszuba Trio “Tempus Fugit”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/caly-ten-jazz-live-gary-guthman-mateusz-kaszuba-trio-tempus-fugit/",
+  "published": "2026-12-12",
+  "fetched_at": "2026-12-12T19:43:31+00:00",
+  "event_date": "2026-12-15 19:00:00"
+ },
+ {
+  "id": "265faecff99f6354",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Świąteczny wymiar słuchania – o muzyce i z muzyką: Izabela Matuła",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/swiateczny-wymiar-sluchania-o-muzyce-i-z-muzyka-izabela-matula/",
+  "published": "2026-12-12",
+  "fetched_at": "2026-12-12T19:43:31+00:00",
+  "event_date": "2026-12-16 19:00:00"
+ },
+ {
   "id": "704ec12418b9f8ed",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
