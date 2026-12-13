@@ -856,6 +856,26 @@
   "image": "https://atenska12.pl/wp-content/uploads/2026/11/przedszkolaki-15-listopada-724x1024.webp"
  },
  {
+  "id": "5dffe0f0cdfdafc5",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "32 Niedziela Zwykła",
+  "lead": "8 listopada 2026 r.",
+  "url": "https://atenska12.pl/32-niedziela-zwykla/",
+  "published": "2026-11-08",
+  "fetched_at": "2026-12-13T19:10:27+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1"
+   ],
+   "missing": "church interior"
+  }
+ },
+ {
   "id": "d88312614ff9f5cc",
   "source": "prom",
   "source_name": "PROM Kultury Saska Kępa",
