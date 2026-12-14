@@ -1,5 +1,61 @@
 [
  {
+  "id": "665f37a2983f6730",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "TEATR KĘPA: “Mamy siebie” – PREMIERA",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/teatr-kepa-mamy-siebie-premiera/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:59:06+00:00",
+  "event_date": "2026-12-17 19:00:00"
+ },
+ {
+  "id": "d9076b06e44327cd",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Zagraj to jeszcze raz! Święta jak z filmu",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/zagraj-to-jeszcze-raz-swieta-jak-z-filmu/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:59:06+00:00",
+  "event_date": "2026-12-18 19:00:00"
+ },
+ {
+  "id": "a6d7dcb3a13148ef",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Świąteczne Smyki na Kępie",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/swiateczne-smyki-na-kepie/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:59:06+00:00",
+  "event_date": "2026-12-19 10:30:00"
+ },
+ {
+  "id": "45eb2344ca0cc716",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "3 Niedziela Adwentu",
+  "lead": "13 grudnia 2026 r.",
+  "url": "https://atenska12.pl/3-niedziela-adwentu/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-14T20:59:16+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-4"
+   ]
+  }
+ },
+ {
   "id": "71dc3e138d742601",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
