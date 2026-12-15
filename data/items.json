@@ -1,5 +1,38 @@
 [
  {
+  "id": "f0048c7fc8d4666e",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Lectio Divina",
+  "lead": "7 stycznia 2027 r.",
+  "url": "https://atenska12.pl/lectio-divina/",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-15T12:35:33+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "library",
+   "picks": [
+    "library-2",
+    "library-4",
+    "library-3"
+   ]
+  }
+ },
+ {
+  "id": "7b166939ad7b17af",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Koncert Chóru „Endorfina”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/koncert-choru-endorfina/",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-15T12:35:24+00:00",
+  "event_date": "2026-12-19 17:00:00"
+ },
+ {
   "id": "665f37a2983f6730",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
