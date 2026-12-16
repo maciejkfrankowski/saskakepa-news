@@ -1,5 +1,18 @@
 [
  {
+  "id": "440dacec40771aaa",
+  "source": "narodowy",
+  "source_name": "PGE Narodowy",
+  "category": "okolica",
+  "title": "„Następny stadion proszę” - Sylwia Grzeszczak zagra we wrześniu na ORLEN Narodowym!",
+  "lead": "Sylwia Grzeszczak ogłasza drugi koncert stadionowy! „Następny stadion proszę” odbędzie się 3 września 2027 roku na ORLEN Narodowym w Warszawie. To spełnienie kolejnego marzenia artystki i prezent dla fanów, którzy po…",
+  "url": "https://www.orlennarodowy.com.pl/aktualnosci/15504,-nastepny-stadion-prosze-sylwia-grzeszczak-zagra-we-wrzesniu-na-orlen-narodowym",
+  "published": "2026-12-16",
+  "fetched_at": "2026-12-16T15:27:28+00:00",
+  "event_date": "",
+  "image": "https://www.orlennarodowy.com.pl//upload/editor/image/b_2057461641.png"
+ },
+ {
   "id": "f0048c7fc8d4666e",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
@@ -67,6 +80,26 @@
   "published": "2026-12-14",
   "fetched_at": "2026-12-14T20:59:06+00:00",
   "event_date": "2026-12-19 10:30:00"
+ },
+ {
+  "id": "14f014efb954fc00",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Spotkanie Lectio Divina",
+  "lead": "7 stycznia 2027 r.",
+  "url": "https://atenska12.pl/spotkanie-lectio-divina/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-16T15:27:36+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "library",
+   "picks": [
+    "library-2",
+    "library-4"
+   ]
+  }
  },
  {
   "id": "45eb2344ca0cc716",
