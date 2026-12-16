@@ -1,5 +1,17 @@
 [
  {
+  "id": "2f1d61e221959dac",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "KINO KĘPA: “Przepis na święta”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/kino-kepa-przepis-na-swieta/",
+  "published": "2026-12-16",
+  "fetched_at": "2026-12-16T20:15:19+00:00",
+  "event_date": "2026-12-19 19:00:00"
+ },
+ {
   "id": "440dacec40771aaa",
   "source": "narodowy",
   "source_name": "PGE Narodowy",
