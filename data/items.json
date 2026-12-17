@@ -1,5 +1,38 @@
 [
  {
+  "id": "ec90ba6f5e056c05",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "MAŁY TEATR KĘPA: Latający Teatr Sztuka Ciała „Świąteczne figle i psoty”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/maly-teatr-kepa-latajacy-teatr-sztuka-ciala-swiateczne-figle-i-psoty-animacje-teatralne-z-postaciami-teatru-sztuka-ciala/",
+  "published": "2026-12-17",
+  "fetched_at": "2026-12-17T17:11:51+00:00",
+  "event_date": "2026-12-20 12:00:00"
+ },
+ {
+  "id": "d7a056b8e5b0818a",
+  "source": "prom",
+  "source_name": "PROM Kultury Saska Kępa",
+  "category": "kultura",
+  "title": "Program na styczeń",
+  "lead": "Styczeń w PROMie to muzyczne emocje najwyższej próby, intrygujące rozmowy i karnawałowy zawrót głowy ✨🎶 Początek roku ma w sobie […]",
+  "url": "https://promkultury.pl/program-na-styczen-4/",
+  "published": "2026-12-17",
+  "fetched_at": "2026-12-17T17:11:50+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "stage",
+   "picks": [
+    "stage-1",
+    "stage-5",
+    "stage-2"
+   ]
+  }
+ },
+ {
   "id": "2f1d61e221959dac",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
