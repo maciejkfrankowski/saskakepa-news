@@ -1,5 +1,17 @@
 [
  {
+  "id": "96b0f966c297fdbb",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Wernisaż wystawy: “Wajda w plakacie”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/wernisaz-wystawy-wajda-w-plakacie/",
+  "published": "2026-12-18",
+  "fetched_at": "2026-12-18T10:36:23+00:00",
+  "event_date": "2026-12-20 17:00:00"
+ },
+ {
   "id": "ec90ba6f5e056c05",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
