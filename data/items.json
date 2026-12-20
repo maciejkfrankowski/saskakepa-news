@@ -1,5 +1,25 @@
 [
  {
+  "id": "73d5c3881f257366",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Msze św. w Boże Narodzenie",
+  "lead": "24-26 grudnia 2026 r.",
+  "url": "https://atenska12.pl/msze-sw-w-boze-narodzenie/",
+  "published": "2026-12-19",
+  "fetched_at": "2026-12-20T10:12:21+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2"
+   ],
+   "missing": "church interior"
+  }
+ },
+ {
   "id": "6b26b899362dc5ec",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
