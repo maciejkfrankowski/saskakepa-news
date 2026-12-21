@@ -1,5 +1,77 @@
 [
  {
+  "id": "1a6aa4fb64241aeb",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "76. Wieczory z Poezją i Muzyką",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/76-wieczory-z-poezja-i-muzyka/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-21 19:00:00"
+ },
+ {
+  "id": "3a7d543396286b06",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Teresa Drozda przypomina: Rok bez Magdy",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/teresa-drozda-przypomina-rok-bez-magdy/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-22 19:00:00"
+ },
+ {
+  "id": "e792b0aebf8a0391",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "“Lulejże mi, lulej” Anna Sroka-Hryń",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/lulejze-mi-lulej-anna-sroka-hryn/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-27 18:00:00"
+ },
+ {
+  "id": "334d74cbb4ce0840",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Kinga Rataj kolędowo „Czekając na cud”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/kinga-rataj-koledowo-czekajac-na-cud/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-28 19:00:00"
+ },
+ {
+  "id": "f3addd2c09f8c506",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "Koncert „Edith Piaf i Oni… Aznavour, Montand, Moustaki…”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/koncert-edith-piaf-i-oni-aznavour-montand-moustaki-12/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-29 19:00:00"
+ },
+ {
+  "id": "786b5436b5bb28bb",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "KINO KĘPA: “Lalka”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/kino-kepa-lalka-6/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:54:35+00:00",
+  "event_date": "2026-12-30 19:00:00"
+ },
+ {
   "id": "73d5c3881f257366",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
