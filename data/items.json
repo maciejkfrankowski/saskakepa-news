@@ -221,6 +221,26 @@
   "image": "https://www.orlennarodowy.com.pl//upload/editor/image/b_2057461641.png"
  },
  {
+  "id": "c50c4e51e33dcae4",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Adwentowe Rekolekcje Parafialne",
+  "lead": "ks. prof. Witold Kawecki",
+  "url": "https://atenska12.pl/adwentowe-rekolekcje-parafialne/",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-22T11:41:36+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2"
+   ],
+   "missing": "church interior"
+  }
+ },
+ {
   "id": "f0048c7fc8d4666e",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
@@ -450,6 +470,27 @@
   "published": "2026-12-07",
   "fetched_at": "2026-12-07T15:30:02+00:00",
   "event_date": "2026-12-12 10:30:00"
+ },
+ {
+  "id": "7c3a238c781e64ec",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Spotkanie z Mikołajem",
+  "lead": "13 grudnia 2026 r.",
+  "url": "https://atenska12.pl/spotkanie-z-mikolajem/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-22T11:41:36+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4",
+    "celebration-1"
+   ],
+   "missing": "christmas tree"
+  }
  },
  {
   "id": "78adbd13ecf459b9",
