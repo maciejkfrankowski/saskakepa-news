@@ -1,5 +1,30 @@
 [
  {
+  "id": "21e3f87ecea69f7c",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "KINO KĘPA: “Jestem Rocky”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/kino-kepa-jestem-rocky/",
+  "published": "2026-12-23",
+  "fetched_at": "2026-12-23T17:52:17+00:00",
+  "event_date": "2027-01-05 19:00:00"
+ },
+ {
+  "id": "742751ef4367df4b",
+  "source": "narodowy",
+  "source_name": "PGE Narodowy",
+  "category": "okolica",
+  "title": "Zmiany w dostępności atrakcji na ORLEN Narodowym w okresie świątecznym",
+  "lead": "Planujesz wizytę na stadionie podczas nadchodzących świąt i przerwy noworocznej? Zapoznaj się ze zmianami w dostępności atrakcji na ORLEN Narodowym w okresie świątecznym.",
+  "url": "https://www.orlennarodowy.com.pl/aktualnosci/15517,zmiany-w-dostepnosci-atrakcji-na-orlen-narodowym-w-okresie-swiatecznym",
+  "published": "2026-12-23",
+  "fetched_at": "2026-12-23T17:52:17+00:00",
+  "event_date": "",
+  "image": "https://www.orlennarodowy.com.pl//upload/editor/image/b_1769355462.png"
+ },
+ {
   "id": "17f290b3d900c333",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
