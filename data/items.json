@@ -1,5 +1,25 @@
 [
  {
+  "id": "29c8b20bdbc276c4",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "PLAN KOLĘDY",
+  "lead": "Styczeń 2027",
+  "url": "https://atenska12.pl/plan-koledy-2/",
+  "published": "2026-12-24",
+  "fetched_at": "2026-12-24T17:40:54+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-4"
+   ]
+  }
+ },
+ {
   "id": "21e3f87ecea69f7c",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
