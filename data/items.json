@@ -1,5 +1,26 @@
 [
  {
+  "id": "070249248f10be0e",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Uroczystość Świętej Rodziny",
+  "lead": "27 grudnia 2026 r.",
+  "url": "https://atenska12.pl/uroczystosc-swietej-rodziny-2/",
+  "published": "2026-12-27",
+  "fetched_at": "2026-12-27T11:12:46+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-2",
+    "celebration-3"
+   ],
+   "missing": "nativity scene"
+  }
+ },
+ {
   "id": "29c8b20bdbc276c4",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
