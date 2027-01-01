@@ -1,5 +1,25 @@
 [
  {
+  "id": "ab2d77ad341050dd",
+  "source": "parafia-atenska",
+  "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
+  "category": "dzielnica",
+  "title": "Orszak Trzech Króli",
+  "lead": "6 stycznia 2027 r.",
+  "url": "https://atenska12.pl/orszak-trzech-kroli-2/",
+  "published": "2027-01-01",
+  "fetched_at": "2027-01-01T12:53:22+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-5",
+    "celebration-1"
+   ]
+  }
+ },
+ {
   "id": "3190960a80203e01",
   "source": "prom-wydarzenia",
   "source_name": "PROM Kultury – repertuar",
