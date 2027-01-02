@@ -1,5 +1,17 @@
 [
  {
+  "id": "ce434b78c870b088",
+  "source": "prom-wydarzenia",
+  "source_name": "PROM Kultury – repertuar",
+  "category": "kultura",
+  "title": "KINO KĘPA: “Dziki koń dziewięć”",
+  "lead": "",
+  "url": "https://promkultury.pl/wydarzenie/kino-kepa-dziki-kon-dziewiec/",
+  "published": "2027-01-02",
+  "fetched_at": "2027-01-02T11:32:54+00:00",
+  "event_date": "2027-01-09 19:00:00"
+ },
+ {
   "id": "ab2d77ad341050dd",
   "source": "parafia-atenska",
   "source_name": "Parafia Miłosierdzia Bożego (Ateńska)",
